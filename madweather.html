@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>madweather — NYC Weather. Real Talk.</title>
+    <meta name="description" content="NYC weather for real New Yorkers. Borough-by-borough forecasts, subway alerts, and NYC vernacular commentary. Free on the App Store.">
+    <link rel="canonical" href="https://malikbanksnyc.com/madweather">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="madweather — NYC Weather. Real Talk.">
+    <meta property="og:description" content="NYC weather for real New Yorkers. Borough-by-borough forecasts, subway alerts, and NYC vernacular commentary.">
+    <meta property="og:url" content="https://malikbanksnyc.com/madweather">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@malikbanksnyc">
+    <meta name="twitter:title" content="madweather — NYC Weather. Real Talk.">
+    <meta name="twitter:description" content="NYC weather for real New Yorkers. Borough-by-borough forecasts, subway alerts, and NYC vernacular commentary.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
@@ -18,6 +28,15 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; animation: none !important; }
+        }
 
         body {
             font-family: 'DM Sans', -apple-system, sans-serif;
@@ -219,9 +238,11 @@
 
         .section-label {
             font-size: 12px;
+            font-weight: 400;
             letter-spacing: 0.12em;
             text-transform: uppercase;
             color: var(--text-muted);
+            margin-top: 0;
             margin-bottom: 48px;
         }
 
@@ -424,10 +445,10 @@
                 <p class="hero-eyebrow">iOS · Weather · New York City</p>
                 <h1 class="hero-title">madweather</h1>
                 <p class="hero-subtitle">NYC weather. Real talk.</p>
-                <p class="hero-desc">A weather app built for New Yorkers who keep it real. No fluff, no corporate meteorology speak — just the raw conditions, delivered with the same energy as the city itself. Borough-by-borough breakdowns, NYC slang forecasts, and achievements for surviving every season the city throws at you.</p>
+                <p class="hero-desc">A weather app built for New Yorkers who keep it real. No fluff, no corporate meteorology speak — just the raw conditions, delivered with the same energy as the city itself. Borough-by-borough breakdowns, NYC vernacular forecasts, and achievements for surviving every season the city throws at you.</p>
                 <div class="btn-row">
                     <a href="https://apps.apple.com/us/app/madweather/id6758524351" target="_blank" class="btn-primary">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                         Download on the App Store
                     </a>
                     <a href="index.html" class="btn-outline">← Back</a>
@@ -436,16 +457,16 @@
 
             <div class="hero-phones">
                 <div class="phone-wrap back">
-                    <img src="03_BoroGlance.png" alt="Boro at a Glance">
+                    <img src="03_BoroGlance.png" alt="Boro at a Glance" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <div class="phone-wrap main">
-                    <img src="02_Home.png" alt="Today View">
+                    <img src="02_Home.png" alt="Today View" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <div class="phone-wrap side">
-                    <img src="04_Achievements.png" alt="Achievements">
+                    <img src="04_Achievements.png" alt="Achievements" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <div class="phone-wrap far-back">
-                    <img src="01_Welcome.png" alt="Welcome">
+                    <img src="01_Welcome.png" alt="Welcome" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -455,7 +476,7 @@
 <!-- FEATURES -->
 <section class="features">
     <div class="container">
-        <p class="section-label">What it does</p>
+        <h2 class="section-label">What it does</h2>
         <div class="features-grid">
             <div class="feature-item">
                 <h3>Real NYC Energy</h3>
@@ -476,29 +497,29 @@
 <!-- SCREENSHOTS GALLERY -->
 <section class="gallery">
     <div class="container">
-        <p class="section-label">Screenshots</p>
+        <h2 class="section-label">Screenshots</h2>
         <div class="gallery-grid">
             <div>
                 <div class="gallery-item">
-                    <img src="01_Welcome.png" alt="Welcome Screen">
+                    <img src="01_Welcome.png" alt="Welcome Screen" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <p class="gallery-caption">Welcome</p>
             </div>
             <div>
                 <div class="gallery-item">
-                    <img src="02_Home.png" alt="Today View">
+                    <img src="02_Home.png" alt="Today View" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <p class="gallery-caption">Today View</p>
             </div>
             <div>
                 <div class="gallery-item">
-                    <img src="03_BoroGlance.png" alt="Boro at a Glance">
+                    <img src="03_BoroGlance.png" alt="Boro at a Glance" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <p class="gallery-caption">Boro at a Glance</p>
             </div>
             <div>
                 <div class="gallery-item">
-                    <img src="04_Achievements.png" alt="Achievements">
+                    <img src="04_Achievements.png" alt="Achievements" width="1290" height="2796" loading="lazy" decoding="async">
                 </div>
                 <p class="gallery-caption">Achievements</p>
             </div>
@@ -509,7 +530,7 @@
 <!-- TECH -->
 <section class="tech-section">
     <div class="container">
-        <p class="section-label">Built with</p>
+        <h2 class="section-label">Built with</h2>
         <div class="tech-pills">
             <span class="tech-pill">SwiftUI</span>
             <span class="tech-pill">CoreLocation</span>
@@ -547,7 +568,7 @@
             <nav class="footer-links">
                 <a href="index.html">Portfolio</a>
                 <a href="https://github.com/zerobleek" target="_blank">GitHub</a>
-                <a href="https://twitter.com/zerobleek" target="_blank">Twitter</a>
+                <a href="https://twitter.com/malikbanksnyc" target="_blank">Twitter</a>
             </nav>
         </div>
     </div>
