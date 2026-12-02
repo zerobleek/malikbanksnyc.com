@@ -4,21 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UNCONTAINED — Supercritical Events</title>
+    <meta name="description" content="A nuclear fission puzzle game. 72 levels. 9 atom types. 1 split to end the universe. Live on the App Store.">
+    <link rel="canonical" href="https://malikbanksnyc.com/uncontained">
 
     <!-- Open Graph -->
     <meta property="og:title" content="UNCONTAINED — Supercritical Events">
     <meta property="og:description" content="A nuclear fission puzzle game. 72 levels. 9 atom types. 1 split to end the universe.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://malikbanksnyc.com/uncontained.html">
-    <!-- <meta property="og:image" content="uncontained-og.png"> -->
+    <meta property="og:url" content="https://malikbanksnyc.com/uncontained">
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@malikbanksnyc">
     <meta name="twitter:title" content="UNCONTAINED — Supercritical Events">
     <meta name="twitter:description" content="A nuclear fission puzzle game. 72 levels. 9 atom types. 1 split to end the universe.">
 
     <!-- Apple Smart App Banner -->
-    <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
+    <meta name="apple-itunes-app" content="app-id=6761268905">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,6 +36,15 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; animation: none !important; }
+        }
 
         body {
             font-family: 'DM Sans', -apple-system, sans-serif;
@@ -715,7 +726,7 @@
             <nav class="footer-links">
                 <a href="index.html">Portfolio</a>
                 <a href="https://github.com/zerobleek" target="_blank">GitHub</a>
-                <a href="https://twitter.com/zerobleek" target="_blank">Twitter</a>
+                <a href="https://twitter.com/malikbanksnyc" target="_blank">Twitter</a>
             </nav>
         </div>
     </div>

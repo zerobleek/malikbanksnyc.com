@@ -75,6 +75,16 @@
 
         html { scroll-behavior: smooth; }
 
+        /* Accessibility */
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+            outline: 2px solid var(--ink);
+            outline-offset: 3px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; animation: none !important; }
+        }
+
         /* Glitch keyframes */
         @keyframes omGlitch {
             0%   { transform: translate(0, 0); text-shadow: none; }
@@ -710,22 +720,22 @@
 
             <a href="https://apps.apple.com/us/app/madweather/id6758524351" target="_blank" rel="noopener" class="app-row" data-glitch-parent>
                 <span class="app-name" data-glitch>MadWeather</span>
-                <span class="app-desc">Hyperlocal forecasts. No accounts, no tracking.</span>
+                <span class="app-desc">NYC weather. Real talk.</span>
                 <span class="app-cta">App Store ↗</span>
             </a>
             <a href="https://apps.apple.com/us/app/focus-deck-focus-timer/id6771453354" target="_blank" rel="noopener" class="app-row" data-glitch-parent>
                 <span class="app-name" data-glitch>FOCUS//DECK</span>
-                <span class="app-desc">A focus timer that works like a deck of cards.</span>
+                <span class="app-desc">ADHD study &amp; focus timer.</span>
                 <span class="app-cta">App Store ↗</span>
             </a>
             <a href="https://apps.apple.com/us/app/uncontained/id6761268905" target="_blank" rel="noopener" class="app-row" data-glitch-parent>
                 <span class="app-name" data-glitch>UNCONTAINED</span>
-                <span class="app-desc">Track what you own without a subscription.</span>
+                <span class="app-desc">Chain reaction physics puzzles.</span>
                 <span class="app-cta">App Store ↗</span>
             </a>
             <a href="https://apps.apple.com/us/app/momknows/id6763380814" target="_blank" rel="noopener" class="app-row" data-glitch-parent>
                 <span class="app-name" data-glitch>MomKnows!</span>
-                <span class="app-desc">The answers moms actually give, in one place.</span>
+                <span class="app-desc">Capture what Mom (or anyone) knows. On-device, no cloud.</span>
                 <span class="app-cta">App Store ↗</span>
             </a>
             <a href="https://apps.apple.com/us/app/go-bobby-go-road-trip/id6810872232" target="_blank" rel="noopener" class="app-row" data-glitch-parent>
@@ -934,6 +944,7 @@
         }
 
         function start(ev) {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
             var t = target(ev.currentTarget);
             if (t.__iv) return;
             var orig = t.__orig || t.textContent;
